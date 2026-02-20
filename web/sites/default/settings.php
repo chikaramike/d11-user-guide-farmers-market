@@ -258,7 +258,10 @@ $databases = [];
  * directory in the public files path. The setting below allows you to set
  * its location.
  */
-# $settings['config_sync_directory'] = '/directory/outside/webroot';
+// Recommended: store configuration sync directory outside the web root
+// so it is not directly accessible via the webserver. This places the
+// sync directory at <project-root>/config/sync when `web/` is the app root.
+$settings['config_sync_directory'] = $app_root . '/../config/sync';
 
 /**
  * Settings:

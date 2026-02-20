@@ -51,3 +51,7 @@ Thumbs.db
 
 # PHPStorm meta
 .phpstorm.meta.php
+
+# Workspace
+d11-user-guide-market.code-workspace
+

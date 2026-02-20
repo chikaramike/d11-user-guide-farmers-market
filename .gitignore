@@ -1,0 +1,53 @@
+# Drupal 11 project .gitignore
+
+# Composer / vendor
+/vendor/
+
+# Web root contributed code (can be built/managed by Composer)
+/web/core/
+/web/modules/contrib/
+/web/profiles/contrib/
+/web/themes/contrib/
+
+# Uploaded files, private files, and generated artifacts
+/web/sites/*/files/
+/web/sites/*/private/
+/web/sites/*/phpunit/
+/web/sites/*/styles/
+/web/sites/simpletest/
+
+# Local settings and service overrides
+/web/sites/*/settings.local.php
+/web/sites/*/services.local.yml
+/web/sites/*/settings.ddev.php
+
+# DDEV
+/.ddev/
+
+# Node / frontend
+/node_modules/
+/dist/
+/build/
+
+# Logs, cache, temp
+/logs/
+/tmp/
+
+# IDEs and editors
+/.idea/
+/.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Swap / backup files
+*~
+*.swp
+
+# Environment files
+.env
+.env.*
+
+# PHPStorm meta
+.phpstorm.meta.php

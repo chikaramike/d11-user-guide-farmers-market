@@ -1,0 +1,17 @@
+uuid: f3c7f47b-9dc0-42bb-a3bd-01cbf7d1f335
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus: {  }
+    parent: ''
+name: Vendor
+type: vendor
+description: 'Information about a vendor'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: false

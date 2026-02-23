@@ -20,10 +20,10 @@ settings:
       - '|'
       - bulletedList
       - numberedList
+      - horizontalLine
       - '|'
       - blockQuote
       - drupalInsertImage
-      - '|'
       - heading
       - code
       - '|'

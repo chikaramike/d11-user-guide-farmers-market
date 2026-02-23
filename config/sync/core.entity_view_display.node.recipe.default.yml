@@ -6,6 +6,7 @@ dependencies:
     - field.field.node.recipe.field_ingredients
     - field.field.node.recipe.field_main_image
     - field.field.node.recipe.field_submitted_by
+    - image.style.extra_medium_300_x_200
     - node.type.recipe
   module:
     - image
@@ -21,18 +22,18 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 103
+    weight: 1
     region: content
   field_main_image:
     type: image
-    label: above
+    label: hidden
     settings:
       image_link: ''
-      image_style: ''
+      image_style: extra_medium_300_x_200
       image_loading:
         attribute: lazy
     third_party_settings: {  }
-    weight: 102
+    weight: 0
     region: content
   field_submitted_by:
     type: entity_reference_label
@@ -40,11 +41,11 @@ content:
     settings:
       link: true
     third_party_settings: {  }
-    weight: 104
+    weight: 2
     region: content
   links:
     settings: {  }
     third_party_settings: {  }
-    weight: 100
+    weight: 3
     region: content
 hidden: {  }

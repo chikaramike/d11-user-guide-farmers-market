@@ -1,0 +1,15 @@
+uuid: 3a9af04a-29ea-4900-9bea-70211003c1a2
+langcode: en
+status: true
+dependencies: {  }
+name: extra_medium_300_x_200
+label: 'Extra Medium (300 x 200)'
+effects:
+  5cab4f87-da60-45d9-8ee4-6d42b7b3694a:
+    uuid: 5cab4f87-da60-45d9-8ee4-6d42b7b3694a
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 300
+      height: 200
+      anchor: center-center

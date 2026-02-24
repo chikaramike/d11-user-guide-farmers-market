@@ -1,0 +1,22 @@
+uuid: a401d2f1-8ca9-47e2-a60b-5538a52b1984
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - honey
+_core:
+  default_config_hash: 54bunyLhlPXABruD3BLrznvrIrr9hjMBriwIk4I8fvM
+id: honey_help
+theme: honey
+region: content
+weight: -5
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

@@ -1,0 +1,22 @@
+uuid: 71bfda3a-40dd-4799-a1e5-7a90df885fba
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - honey
+_core:
+  default_config_hash: Intk2MbRno7ZV9-LHc1Wtcs7YTU2sbmR6-deEwIep80
+id: honey_content
+theme: honey
+region: content
+weight: -3
+provider: null
+plugin: system_main_block
+settings:
+  id: system_main_block
+  label: 'Main page content'
+  label_display: '0'
+  provider: system
+visibility: {  }

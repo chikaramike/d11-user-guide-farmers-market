@@ -1,0 +1,23 @@
+uuid: 6dbceb97-4fef-4188-89ff-c771f24f790d
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:934a292d-cc0c-4738-8218-caab19f1d8ff'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_hoursandlocationblock
+theme: olivero
+region: sidebar
+weight: 0
+provider: null
+plugin: 'block_content:934a292d-cc0c-4738-8218-caab19f1d8ff'
+settings:
+  id: 'block_content:934a292d-cc0c-4738-8218-caab19f1d8ff'
+  label: 'Hours and location'
+  label_display: visible
+  provider: block_content
+  view_mode: full
+visibility: {  }
